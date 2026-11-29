@@ -18,6 +18,8 @@ No account, no watermark, no credits, no cloud. Hindi / Devanagari ready.
 
 [Quick start](#-quick-start) · [What's inside](#-whats-inside) · [How it works](#-how-it-works) · [Styles](#style-skins-46) · [Genres](#genre-skills-42) · [Catalog](docs/catalog.md) · [Changelog](CHANGELOG.md)
 
+🎁 **More free Claude Code plugins from Viprasol** (trading, AI agents, fintech, voice agents and more): [see them all](#-more-free-claude-code-plugins-from-viprasol) · `claude plugin marketplace add Viprasol-Tech/claude-plugins`
+
 </div>
 
 ---
