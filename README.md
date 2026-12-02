@@ -338,6 +338,7 @@ claude plugin install <plugin>@viprasol
 | [`trading-studio`](https://github.com/Viprasol-Tech/claude-trading-skills) | Pine Script v6, MQL5 Expert Advisors, backtest audits, position sizing |
 | [`agent-trading-guard`](https://github.com/Viprasol-Tech/claude-ai-trading-agent-skills) | AI trading agents that can't blow up an account: order gate, prompt injection, backtest leakage |
 | [`ml-trading-lab`](https://github.com/Viprasol-Tech/claude-ml-trading-skills) | ML for trading without leakage: triple-barrier labels, purged CV, deflated Sharpe |
+| [`broker-apis`](https://github.com/Viprasol-Tech/claude-broker-api-skills) | trading bots on Interactive Brokers, Alpaca and Schwab: logins, limits, reconciliation |
 | [`backtest-lab`](https://github.com/Viprasol-Tech/claude-backtesting-skills) | Python backtests you can trust: framework fill timing, real costs, consistent metrics |
 | [`prediction-markets`](https://github.com/Viprasol-Tech/claude-prediction-market-skills) | Kalshi and Polymarket bots: 2026 APIs, fees, Kelly, arbitrage, market making |
 | [`tradingview-automation`](https://github.com/Viprasol-Tech/claude-tradingview-automation-skills) | TradingView alerts to real orders: webhooks, Zerodha / Angel One, Binance, MT5 |
