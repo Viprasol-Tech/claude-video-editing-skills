@@ -348,6 +348,7 @@ claude plugin install <plugin>@viprasol
 | [`crypto-bots`](https://github.com/Viprasol-Tech/claude-crypto-bot-skills) | exchange bots: signing, order precision, order books, liquidation maths |
 | [`fintech-studio`](https://github.com/Viprasol-Tech/claude-fintech-skills) | payments, ledgers, webhooks, reconciliation, PCI DSS, KYC/AML |
 | [`telegram-bots`](https://github.com/Viprasol-Tech/claude-telegram-bot-skills) | Telegram bots and Mini Apps: webhooks, formatting, broadcasts, Stars payments |
+| [`whatsapp-business`](https://github.com/Viprasol-Tech/claude-whatsapp-business-skills) | the official WhatsApp API: templates, webhooks, 24-hour window, pricing |
 | [`india-stack`](https://github.com/Viprasol-Tech/claude-india-stack-skills) | UPI, GST, Aadhaar eKYC, Account Aggregator, DPDP |
 | [`voice-agents`](https://github.com/Viprasol-Tech/claude-voice-agent-skills) | AI phone agents: telephony, latency, testing, compliance |
 
