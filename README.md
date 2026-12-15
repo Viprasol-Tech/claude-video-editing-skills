@@ -353,6 +353,7 @@ claude plugin install <plugin>@viprasol
 | [`discord-bots`](https://github.com/Viprasol-Tech/claude-discord-bot-skills) | Discord bots: slash commands, components, permissions, rate limits |
 | [`execution-desk`](https://github.com/Viprasol-Tech/claude-execution-tca-skills) | trade execution: VWAP/TWAP schedules, market impact, slippage and TCA |
 | [`risk-desk`](https://github.com/Viprasol-Tech/claude-trading-risk-skills) | trading risk: VaR and ES, backtests, drawdowns, stress tests, kill switches |
+| [`mt5-lab`](https://github.com/Viprasol-Tech/claude-mt5-skills) | MetaTrader 5: order execution, tester, MQL5 linter, MQL4 porting, indicators, Python |
 | [`india-stack`](https://github.com/Viprasol-Tech/claude-india-stack-skills) | UPI, GST, Aadhaar eKYC, Account Aggregator, DPDP |
 | [`voice-agents`](https://github.com/Viprasol-Tech/claude-voice-agent-skills) | AI phone agents: telephony, latency, testing, compliance |
 
