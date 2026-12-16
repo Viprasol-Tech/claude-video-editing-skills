@@ -70,7 +70,15 @@ claude plugin marketplace add Viprasol-Tech/claude-video-editing-skills
 claude plugin install video-studio@claude-video-editing-skills
 ```
 
-**Option B: installer** (copies every skill to `~/.claude/skills`)
+**Option B: the open `skills` installer** ([skills.sh](https://skills.sh), needs Node.js)
+
+```bash
+npx skills add Viprasol-Tech/claude-video-editing-skills --agent claude-code
+```
+
+Choose all skills when it asks: some of them share a script.
+
+**Option C: installer** (copies every skill to `~/.claude/skills`)
 
 ```bash
 git clone https://github.com/Viprasol-Tech/claude-video-editing-skills
