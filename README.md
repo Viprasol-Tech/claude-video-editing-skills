@@ -18,7 +18,7 @@ No account, no watermark, no credits, no cloud. Hindi / Devanagari ready.
 
 [Quick start](#-quick-start) · [What's inside](#-whats-inside) · [How it works](#-how-it-works) · [Styles](#style-skins-46) · [Genres](#genre-skills-42) · [Catalog](docs/catalog.md) · [Changelog](CHANGELOG.md)
 
-▶️ **Publishing on YouTube?** [claude-youtube-analytics-skills](https://github.com/Viprasol-Tech/claude-youtube-analytics-skills) shows where viewers leave and whether a thumbnail really worked · 🎧 **Podcast or voice?** [claude-audio-editing-skills](https://github.com/Viprasol-Tech/claude-audio-editing-skills)
+🖼️ **Thumbnails and social images?** [claude-image-editing-skills](https://github.com/Viprasol-Tech/claude-image-editing-skills) sizes them for every platform and strips hidden GPS · ▶️ **Publishing on YouTube?** [claude-youtube-analytics-skills](https://github.com/Viprasol-Tech/claude-youtube-analytics-skills) shows where viewers leave and whether a thumbnail really worked · 🎧 **Podcast or voice?** [claude-audio-editing-skills](https://github.com/Viprasol-Tech/claude-audio-editing-skills)
 
 🎁 **More free Claude Code plugins from Viprasol** (trading, AI agents, fintech, voice agents and more): [see them all](#-more-free-claude-code-plugins-from-viprasol) · `claude plugin marketplace add Viprasol-Tech/claude-plugins`
 
@@ -346,6 +346,7 @@ claude plugin install <plugin>@viprasol
 | --- | --- |
 | [`audio-studio`](https://github.com/Viprasol-Tech/claude-audio-editing-skills) | podcast and voice audio: clean-up, loudness for Apple Podcasts / ACX, Whisper captions, chapters |
 | [`youtube-analyst`](https://github.com/Viprasol-Tech/claude-youtube-analytics-skills) | YouTube analytics: CTR tests, retention drops with timestamps, metadata and policy checks |
+| [`image-studio`](https://github.com/Viprasol-Tech/claude-image-editing-skills) | images: platform sizes and thumbnails, GPS and EXIF removal, sRGB, compression, product photos |
 | [`trading-studio`](https://github.com/Viprasol-Tech/claude-trading-skills) | Pine Script v6, MQL5 Expert Advisors, backtest audits, position sizing |
 | [`agent-trading-guard`](https://github.com/Viprasol-Tech/claude-ai-trading-agent-skills) | AI trading agents that can't blow up an account: order gate, prompt injection, backtest leakage |
 | [`ml-trading-lab`](https://github.com/Viprasol-Tech/claude-ml-trading-skills) | ML for trading without leakage: triple-barrier labels, purged CV, deflated Sharpe |
